@@ -5,9 +5,9 @@
 #include <OneWire.h>
 #include <DallasTemperature.h>
 
-const char* ssid = "deeptanshu-samanta-Vostro-5625";
-const char* password = "4lx9KYj5";
-const char* serverName = "http://10.42.0.1:5000/predict";
+const char* ssid = SSID;
+const char* password = PASSWORD;
+const char* serverName = PREDICT_SERVER;
 
 /* Pins */
 #define SOIL_PIN 34
